@@ -1,0 +1,2116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DALEMIA — Wedding Content Creator & Editorial Storytelling | Barcelona & Worldwide</title>
+  <meta name="description" content="I’m Marcela, the wedding content creator behind Dalemia. Editorial bridal films and discreet wedding-day storytelling based in Barcelona, available across Spain and worldwide." />
+  <link rel="icon" type="image/png" href="./assets/logo-black.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #FFFFFF;
+      --bg-ivory: #FAF8F5;
+      --bg-sand: #F3EFE8;
+      --bg-stone: #F5F4F1;
+      --ink: #1E1C1A;
+      --ink-muted: #6E6963;
+      --ink-faint: #9A948C;
+      --accent: #8C7158;
+      --line: rgba(30, 28, 26, 0.11);
+      --footer-bg: #111111;
+      --serif: 'Cormorant Garamond', Georgia, serif;
+      --sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      --max: 1320px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--bg);
+      color: var(--ink);
+    }
+
+    body {
+      font-family: var(--sans);
+      background: var(--bg);
+      color: var(--ink);
+      font-weight: 300;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    img, video { display: block; max-width: 100%; }
+    button { font-family: inherit; }
+
+    .container {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 0 2.5rem;
+    }
+
+    .kicker {
+      font-family: var(--sans);
+      font-size: 0.65rem;
+      font-weight: 400;
+      letter-spacing: 0.21em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+
+    .lane-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.42rem;
+      font-size: 0.68rem;
+      font-weight: 500;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      padding-bottom: 0.32rem;
+      border-bottom: 1px solid var(--ink);
+      transition: opacity 0.22s ease;
+      cursor: pointer;
+      background: transparent;
+      border-top: none;
+      border-left: none;
+      border-right: none;
+      color: var(--ink);
+    }
+
+    .lane-link:hover {
+      opacity: 0.56;
+    }
+
+    /* =====================================================================
+       1. MASTHEAD — Centered DALEMIA Logo + Framed EN | ES | RU Only
+       ===================================================================== */
+    .masthead {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .masthead-inner {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 1.3rem 2.5rem;
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
+    }
+
+    .brand-center {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .brand-wordmark {
+      height: 36px;
+      width: auto;
+      object-fit: contain;
+    }
+
+    .masthead-right {
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+    }
+
+    .lang-frame {
+      display: inline-flex;
+      align-items: center;
+      border: 1px solid rgba(30, 28, 26, 0.22);
+      padding: 0.18rem;
+      background: #FFFFFF;
+    }
+
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--ink-muted);
+      font-size: 0.64rem;
+      font-weight: 500;
+      letter-spacing: 0.16em;
+      padding: 0.34rem 0.66rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .lang-btn.active {
+      background: var(--ink);
+      color: #FFFFFF;
+    }
+
+    /* =====================================================================
+       2. HERO TRIPTYCH — [The Atelier] — Fashion (Cormorant Light) — [The Real Swan]
+       ===================================================================== */
+    .fashion-hero {
+      background: var(--bg-ivory);
+      padding: 3.25rem 0 2.75rem;
+    }
+
+    .fashion-triptych {
+      display: grid;
+      grid-template-columns: 1.05fr 0.9fr 0.88fr;
+      gap: 2.75rem;
+      align-items: center;
+    }
+
+    .fashion-film-col.right-stagger {
+      margin-top: 3.25rem;
+    }
+
+    .fashion-video-frame {
+      position: relative;
+      aspect-ratio: 3 / 4.15;
+      overflow: hidden;
+      background: #1C1A18;
+      cursor: pointer;
+    }
+
+    .fashion-film-col.right-stagger .fashion-video-frame {
+      aspect-ratio: 3 / 3.95;
+    }
+
+    .fashion-video-frame video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.9s cubic-bezier(0.2, 0.8, 0.2, 1);
+    }
+
+    .fashion-video-frame:hover video {
+      transform: scale(1.028);
+    }
+
+    .fashion-video-frame::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(0,0,0,0) 68%, rgba(0,0,0,0.42) 100%);
+      pointer-events: none;
+    }
+
+    .film-duration {
+      position: absolute;
+      left: 1rem;
+      bottom: 1rem;
+      z-index: 3;
+      color: rgba(255, 255, 255, 0.92);
+      font-size: 0.68rem;
+      font-weight: 400;
+      letter-spacing: 0.14em;
+    }
+
+    .film-play-circle {
+      position: absolute;
+      right: 1rem;
+      bottom: 0.85rem;
+      z-index: 3;
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.72);
+      background: rgba(20, 18, 16, 0.28);
+      backdrop-filter: blur(4px);
+      -webkit-backdrop-filter: blur(4px);
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.72rem;
+      transition: all 0.25s ease;
+    }
+
+    .fashion-video-frame:hover .film-play-circle {
+      background: rgba(255, 255, 255, 0.92);
+      color: var(--ink);
+      border-color: #FFFFFF;
+    }
+
+    .fashion-film-caption {
+      font-family: var(--serif);
+      font-weight: 300;
+      font-size: 1.95rem;
+      line-height: 1.15;
+      color: var(--ink);
+      margin-top: 0.9rem;
+    }
+
+    .fashion-center-copy {
+      text-align: center;
+      padding: 1rem 0.5rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    /* Written in the light Cormorant Garamond 'czcionka' from image_2 */
+    .fashion-heading {
+      font-family: var(--serif);
+      font-weight: 300;
+      font-size: clamp(3.3rem, 5.2vw, 4.75rem);
+      line-height: 1.02;
+      letter-spacing: 0.01em;
+      color: var(--ink);
+      margin-bottom: 1.25rem;
+    }
+
+    .fashion-sub {
+      font-size: 0.9rem;
+      color: var(--ink-muted);
+      max-width: 320px;
+      line-height: 1.75;
+      margin-bottom: 1.85rem;
+    }
+
+    /* =====================================================================
+       3. STATS (2 ITEMS ONLY) + AS SEEN STRIP (WITHOUT BBFW & WITHOUT EN·ES·RU)
+       ===================================================================== */
+    .stats-strip-wrap {
+      background: var(--bg-ivory);
+      padding: 0.5rem 0 2.5rem;
+    }
+
+    .two-stats-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4.5rem;
+      padding-top: 1.65rem;
+      border-top: 1px solid var(--line);
+      max-width: 560px;
+    }
+
+    .stat-number {
+      font-family: var(--serif);
+      font-weight: 400;
+      font-size: 1.95rem;
+      line-height: 1.08;
+      color: var(--ink);
+    }
+
+    .stat-caption {
+      font-size: 0.65rem;
+      letter-spacing: 0.17em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      margin-top: 0.3rem;
+    }
+
+    .as-seen-band {
+      background: var(--bg-sand);
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      padding: 1.95rem 0;
+    }
+
+    .as-seen-label {
+      font-size: 0.64rem;
+      font-weight: 500;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      margin-bottom: 1.05rem;
+    }
+
+    .as-seen-logos {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 3.1rem;
+    }
+
+    .as-seen-item {
+      font-family: var(--serif);
+      font-weight: 400;
+      font-size: 1.34rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--ink);
+      opacity: 0.82;
+      transition: opacity 0.2s ease;
+    }
+
+    .as-seen-item:hover {
+      opacity: 1;
+    }
+
+    .as-seen-item span {
+      font-family: var(--sans);
+      font-size: 0.56rem;
+      letter-spacing: 0.18em;
+      color: var(--accent);
+      margin-left: 0.4rem;
+      vertical-align: middle;
+    }
+
+    /* =====================================================================
+       4. FOUR ALTERNATING PICTURES (THE SEA · PALAUET · THE SEA · PALAUET)
+       ===================================================================== */
+    .sea-palauet-section {
+      padding: 4.5rem 0 2.5rem;
+      background: var(--bg);
+    }
+
+    .four-photo-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 1.35rem;
+    }
+
+    .alt-photo-card {
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+
+    .alt-photo-frame {
+      aspect-ratio: 266 / 372;
+      overflow: hidden;
+      background: var(--bg-stone);
+    }
+
+    .alt-photo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.9s cubic-bezier(0.2, 0.8, 0.2, 1);
+    }
+
+    .alt-photo-card:hover .alt-photo-frame img {
+      transform: scale(1.03);
+    }
+
+    .alt-photo-caption {
+      font-size: 0.62rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--ink-faint);
+    }
+
+    /* =====================================================================
+       5. COMBINED EDITORIAL MANIFESTO + "I'M MARCELA" SECTION
+       ===================================================================== */
+    .marcela-manifesto {
+      padding: 3.75rem 0 5.25rem;
+      background: var(--bg);
+      text-align: center;
+    }
+
+    .marcela-manifesto-inner {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    .origin-line {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.9rem;
+      font-size: 0.64rem;
+      font-weight: 400;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      margin-bottom: 1.4rem;
+    }
+
+    .origin-rule {
+      width: 34px;
+      height: 1px;
+      background: var(--ink-muted);
+      display: inline-block;
+    }
+
+    .marcela-headline {
+      font-family: var(--serif);
+      font-weight: 300;
+      font-size: clamp(2.35rem, 4.3vw, 3.85rem);
+      line-height: 1.12;
+      color: var(--ink);
+      margin-bottom: 1.55rem;
+    }
+
+    .marcela-headline em {
+      font-style: italic;
+      font-weight: 400;
+    }
+
+    .marcela-story {
+      font-size: 1rem;
+      color: var(--ink-muted);
+      max-width: 670px;
+      margin: 0 auto 1.45rem;
+      line-height: 1.82;
+    }
+
+    .manifesto-subquote {
+      font-family: var(--serif);
+      font-weight: 300;
+      font-style: italic;
+      font-size: clamp(1.25rem, 2vw, 1.6rem);
+      line-height: 1.45;
+      color: var(--ink);
+      max-width: 700px;
+      margin: 0 auto 2rem;
+    }
+
+    .manifesto-links {
+      display: inline-flex;
+      align-items: center;
+      gap: 2.4rem;
+    }
+
+    /* =====================================================================
+       6. MEMBERSHIP — CROSSING WEZOREE & THE WED "LITTLE PAPERS"
+       ===================================================================== */
+    .membership-band {
+      background: var(--bg-stone);
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      padding: 5.5rem 0;
+    }
+
+    .membership-grid {
+      display: grid;
+      grid-template-columns: 1.08fr 0.92fr;
+      gap: 4.25rem;
+      align-items: center;
+    }
+
+    .papers-stage {
+      position: relative;
+      min-height: 440px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .paper-sheet {
+      background: #FFFFFF;
+      border: 1px solid rgba(30, 28, 26, 0.1);
+      padding: 1.35rem 1.4rem 1.5rem;
+      box-shadow: 0 22px 48px rgba(30, 28, 26, 0.08);
+      transition: transform 0.45s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.45s ease, z-index 0s;
+      width: 74%;
+      max-width: 390px;
+    }
+
+    .paper-wezoree {
+      position: relative;
+      z-index: 2;
+      transform: translate(-14%, -18px) rotate(-2.4deg);
+    }
+
+    .paper-thewed {
+      position: absolute;
+      right: 2%;
+      bottom: 4px;
+      z-index: 3;
+      width: 70%;
+      max-width: 365px;
+      transform: rotate(2.8deg);
+      background: #FCFBF9;
+    }
+
+    .paper-wezoree:hover {
+      z-index: 6;
+      transform: translate(-14%, -24px) rotate(-0.6deg);
+      box-shadow: 0 28px 60px rgba(30, 28, 26, 0.13);
+    }
+
+    .paper-thewed:hover {
+      z-index: 6;
+      transform: translateY(-6px) rotate(0.6deg);
+      box-shadow: 0 28px 60px rgba(30, 28, 26, 0.14);
+    }
+
+    .paper-topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 0.7rem;
+      margin-bottom: 0.85rem;
+      border-bottom: 1px solid var(--line);
+      font-size: 0.68rem;
+      color: var(--ink);
+    }
+
+    .paper-pub-name {
+      font-family: var(--serif);
+      font-weight: 500;
+      font-size: 0.98rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+    }
+
+    .paper-thumbs-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0.45rem;
+      margin-bottom: 0.85rem;
+    }
+
+    .paper-thumbs-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.45rem;
+      margin-bottom: 0.85rem;
+    }
+
+    .paper-thumbs-4 img,
+    .paper-thumbs-3 img {
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      object-fit: cover;
+    }
+
+    .paper-crumb {
+      font-size: 0.54rem;
+      color: var(--ink-faint);
+      letter-spacing: 0.04em;
+      margin-bottom: 0.45rem;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .paper-title {
+      font-family: var(--serif);
+      font-weight: 400;
+      font-size: 1.22rem;
+      line-height: 1.2;
+      color: var(--ink);
+      margin-bottom: 0.45rem;
+    }
+
+    .paper-meta {
+      font-size: 0.54rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+
+    .membership-copy .mem-label {
+      font-size: 0.85rem;
+      color: var(--ink);
+      margin-bottom: 0.5rem;
+    }
+
+    .membership-copy h2 {
+      font-family: var(--serif);
+      font-weight: 300;
+      font-style: italic;
+      font-size: clamp(2.6rem, 4.4vw, 3.85rem);
+      line-height: 1.05;
+      margin-bottom: 1.15rem;
+    }
+
+    .membership-copy p {
+      font-size: 0.94rem;
+      color: var(--ink-muted);
+      max-width: 440px;
+      line-height: 1.78;
+      margin-bottom: 1.75rem;
+    }
+
+    .mem-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+    }
+
+    /* =====================================================================
+       7. UNIFIED WEDDINGS & VENUES (2 Rows of 4 + Swipe / Slide to Next Video)
+       ===================================================================== */
+    .weddings-venues-section {
+      padding: 5.5rem 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .category-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .category-title {
+      font-family: var(--serif);
+      font-weight: 300;
+      font-size: clamp(2.35rem, 3.8vw, 3.1rem);
+      line-height: 1.08;
+      color: var(--ink);
+    }
+
+    .category-desc {
+      font-size: 0.92rem;
+      color: var(--ink-muted);
+      max-width: 650px;
+      margin-bottom: 2.65rem;
+    }
+
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 1.5rem;
+    }
+
+    .rows-divider {
+      margin: 2.85rem 0;
+      border: none;
+      border-top: 1px dashed rgba(30, 28, 26, 0.14);
+    }
+
+    .lane-card {
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .lane-media {
+      position: relative;
+      aspect-ratio: 266 / 372;
+      overflow: hidden;
+      background: #EAE6DF;
+      margin-bottom: 1rem;
+    }
+
+    .lane-media video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.85s cubic-bezier(0.2, 0.8, 0.2, 1);
+    }
+
+    /* Keep 4th wedding (1,379 views) strictly Black & White */
+    .lane-media.bw-film video {
+      filter: grayscale(100%) contrast(1.06);
+    }
+
+    .lane-card:hover .lane-media video {
+      transform: scale(1.035);
+    }
+
+    .lane-views-tag {
+      position: absolute;
+      top: 0.75rem;
+      right: 0.75rem;
+      z-index: 3;
+      background: rgba(255, 255, 255, 0.91);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      color: var(--ink);
+      padding: 0.3rem 0.58rem;
+      font-size: 0.58rem;
+      font-weight: 500;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+    }
+
+    .lane-venue-tag {
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      z-index: 3;
+      background: #000000;
+      color: #FFFFFF;
+      padding: 0.48rem 0.8rem;
+      font-family: var(--sans);
+      font-size: 0.58rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      line-height: 1;
+    }
+
+    .lane-card-kicker {
+      font-size: 0.61rem;
+      letter-spacing: 0.17em;
+      text-transform: uppercase;
+      color: var(--ink-faint);
+      margin-bottom: 0.4rem;
+    }
+
+    .lane-card-title {
+      font-family: var(--serif);
+      font-weight: 400;
+      font-size: 1.44rem;
+      line-height: 1.2;
+      color: var(--ink);
+      margin-bottom: 0.45rem;
+    }
+
+    .lane-card-text {
+      font-size: 0.83rem;
+      color: var(--ink-muted);
+      line-height: 1.62;
+    }
+
+    /* Slide / Swipe to Next Video Control Bar */
+    .slide-bar {
+      margin-top: 2.6rem;
+      padding-top: 1.35rem;
+      border-top: 1px solid var(--line);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .slide-hint {
+      font-size: 0.66rem;
+      letter-spacing: 0.19em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+
+    .slide-btns {
+      display: inline-flex;
+      gap: 0.6rem;
+    }
+
+    .slide-btn {
+      border: 1px solid var(--line);
+      background: #FFFFFF;
+      color: var(--ink);
+      padding: 0.55rem 1.05rem;
+      font-size: 0.64rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .slide-btn:hover {
+      background: var(--ink);
+      color: #FFFFFF;
+      border-color: var(--ink);
+    }
+
+    /* =====================================================================
+       8. CONNECT WITH MARCELA + FOOTER
+       ===================================================================== */
+    .inquire-section {
+      padding: 5.5rem 0;
+    }
+
+    .inquire-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 4rem;
+      align-items: start;
+    }
+
+    .inquire-copy h2 {
+      font-family: var(--serif);
+      font-weight: 300;
+      font-size: clamp(2.25rem, 3.6vw, 3.2rem);
+      line-height: 1.1;
+      margin: 0.65rem 0 1rem;
+    }
+
+    .inquire-copy p {
+      font-size: 0.93rem;
+      color: var(--ink-muted);
+      max-width: 435px;
+      margin-bottom: 2.1rem;
+      line-height: 1.75;
+    }
+
+    .contact-rows {
+      display: flex;
+      flex-direction: column;
+      gap: 0.95rem;
+    }
+
+    .contact-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding-bottom: 0.85rem;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .contact-row span {
+      font-size: 0.63rem;
+      letter-spacing: 0.19em;
+      text-transform: uppercase;
+      color: var(--ink-faint);
+    }
+
+    .contact-row a,
+    .contact-row strong {
+      font-family: var(--serif);
+      font-weight: 400;
+      font-size: 1.24rem;
+    }
+
+    .minimal-form {
+      background: var(--bg-stone);
+      padding: 2.3rem;
+      border: 1px solid var(--line);
+      display: flex;
+      flex-direction: column;
+      gap: 1.1rem;
+    }
+
+    .form-2col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+
+    .f-group label {
+      display: block;
+      font-size: 0.62rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      margin-bottom: 0.4rem;
+    }
+
+    .f-group input,
+    .f-group textarea {
+      width: 100%;
+      border: 1px solid var(--line);
+      background: #FFFFFF;
+      padding: 0.82rem 0.92rem;
+      font-family: var(--sans);
+      font-size: 0.87rem;
+      color: var(--ink);
+      outline: none;
+    }
+
+    .f-group input:focus,
+    .f-group textarea:focus {
+      border-color: var(--ink);
+    }
+
+    .form-btns {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.85rem;
+      margin-top: 0.35rem;
+    }
+
+    .btn-black {
+      border: 1px solid var(--ink);
+      background: var(--ink);
+      color: #FFFFFF;
+      padding: 0.96rem 1.4rem;
+      font-size: 0.67rem;
+      font-weight: 500;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: all 0.22s ease;
+    }
+
+    .btn-black:hover {
+      background: transparent;
+      color: var(--ink);
+    }
+
+    .btn-line {
+      border: 1px solid rgba(30, 28, 26, 0.24);
+      background: transparent;
+      color: var(--ink);
+      padding: 0.96rem 1.4rem;
+      font-size: 0.67rem;
+      font-weight: 500;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: border-color 0.22s ease;
+    }
+
+    .btn-line:hover {
+      border-color: var(--ink);
+    }
+
+    .lane-footer {
+      background: var(--footer-bg);
+      color: #FFFFFF;
+      padding: 3.25rem 0 2.6rem;
+    }
+
+    .footer-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 2rem;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .footer-logo-white {
+      height: 30px;
+      width: auto;
+    }
+
+    .footer-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.9rem;
+      font-size: 0.65rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.76);
+    }
+
+    .footer-nav a:hover { color: #FFFFFF; }
+
+    .footer-bottom {
+      padding-top: 1.65rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 1rem;
+      font-size: 0.72rem;
+      color: rgba(255, 255, 255, 0.5);
+    }
+
+    /* =====================================================================
+       SWIPEABLE ON-SITE REEL CINEMA MODAL (Deslizar al Siguiente Vídeo)
+       ===================================================================== */
+    .reel-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 200;
+      background: rgba(14, 13, 12, 0.94);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+    }
+
+    .reel-modal.open {
+      display: flex;
+    }
+
+    .reel-modal-inner {
+      max-width: 860px;
+      width: 100%;
+      display: grid;
+      grid-template-columns: minmax(260px, 370px) 1fr;
+      gap: 2.35rem;
+      align-items: center;
+      color: #FFFFFF;
+      position: relative;
+    }
+
+    .reel-modal-video-wrap {
+      aspect-ratio: 9 / 16;
+      max-height: 83vh;
+      margin: 0 auto;
+      background: #000;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .reel-modal-video-wrap video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .reel-modal-video-wrap.bw-active video {
+      filter: grayscale(100%) contrast(1.06);
+    }
+
+    .reel-modal-close {
+      position: absolute;
+      top: -0.4rem;
+      right: 0;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      background: transparent;
+      color: #FFFFFF;
+      padding: 0.45rem 0.9rem;
+      font-size: 0.63rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      cursor: pointer;
+    }
+
+    .modal-counter {
+      font-size: 0.62rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.55);
+      margin-bottom: 0.35rem;
+    }
+
+    .reel-modal-meta h3 {
+      font-family: var(--serif);
+      font-weight: 300;
+      font-size: 2.15rem;
+      line-height: 1.14;
+      margin: 0.5rem 0 0.9rem;
+    }
+
+    .reel-modal-meta p {
+      font-size: 0.91rem;
+      color: rgba(255, 255, 255, 0.72);
+      line-height: 1.7;
+      margin-bottom: 1.55rem;
+    }
+
+    .modal-swipe-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+      margin-bottom: 1.55rem;
+    }
+
+    .modal-nav-btn {
+      border: 1px solid rgba(255, 255, 255, 0.26);
+      background: rgba(255, 255, 255, 0.08);
+      color: #FFFFFF;
+      padding: 0.62rem 1.1rem;
+      font-size: 0.64rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: background 0.2s ease;
+    }
+
+    .modal-nav-btn:hover {
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    @media (max-width: 1024px) {
+      .fashion-triptych {
+        grid-template-columns: 1fr 1fr;
+      }
+      .fashion-center-copy {
+        grid-column: 1 / -1;
+        order: -1;
+        padding-bottom: 1rem;
+      }
+      .fashion-film-col.right-stagger {
+        margin-top: 0;
+      }
+      .membership-grid,
+      .inquire-grid {
+        grid-template-columns: 1fr;
+        gap: 2.75rem;
+      }
+      .four-photo-grid,
+      .grid-4 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 680px) {
+      .container, .masthead-inner {
+        padding-left: 1.25rem;
+        padding-right: 1.25rem;
+      }
+      .masthead-inner {
+        grid-template-columns: auto auto;
+        justify-content: space-between;
+      }
+      .masthead-spacer { display: none; }
+      .brand-wordmark { height: 28px; }
+      .fashion-triptych {
+        grid-template-columns: 1fr;
+        gap: 1.85rem;
+      }
+      .two-stats-row {
+        gap: 2.25rem;
+      }
+      .four-photo-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 0.9rem;
+      }
+      /* Horizontal touch swipe rail for Weddings & Venues on mobile ("Deslizar al siguiente video") */
+      .grid-4.swipe-rail {
+        display: flex;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        gap: 1rem;
+        padding-bottom: 0.75rem;
+        -webkit-overflow-scrolling: touch;
+      }
+      .grid-4.swipe-rail .lane-card {
+        min-width: 78%;
+        scroll-snap-align: start;
+      }
+      .papers-stage {
+        min-height: 390px;
+      }
+      .paper-sheet {
+        width: 86%;
+      }
+      .paper-wezoree {
+        transform: translate(-6%, -22px) rotate(-2deg);
+      }
+      .paper-thewed {
+        width: 82%;
+        right: 0;
+      }
+      .form-2col,
+      .form-btns,
+      .reel-modal-inner {
+        grid-template-columns: 1fr;
+      }
+      .reel-modal-video-wrap { max-height: 55vh; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 1. MASTHEAD: Centered DALEMIA Logo + Framed EN | ES | RU Only -->
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="masthead-spacer" aria-hidden="true"></div>
+
+      <a href="#" class="brand-center" aria-label="Dalemia Weddings">
+        <img class="brand-wordmark" src="./assets/logo-black.png" alt="DALEMIA WEDDINGS" />
+      </a>
+
+      <div class="masthead-right">
+        <div class="lang-frame" role="group" aria-label="Language selector">
+          <button type="button" class="lang-btn active" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="es">ES</button>
+          <button type="button" class="lang-btn" data-lang="ru">RU</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. HERO TRIPTYCH: [The Atelier] — Fashion (Light Cormorant Font) — [The Real Swan] -->
+    <section id="fashion" class="fashion-hero">
+      <div class="container">
+        <div class="fashion-triptych">
+          <!-- Left Film: The Atelier (00:27) -->
+          <div class="fashion-film-col">
+            <div class="fashion-video-frame" data-film-index="0">
+              <video id="fashionVid1" src="./assets/videos/fashion-jimmychoo-253k.mp4#t=5.2" poster="./assets/posters/fashion-atelier.jpg" muted loop playsinline preload="metadata"></video>
+              <span class="film-duration">00:27</span>
+              <span class="film-play-circle" aria-hidden="true">▶</span>
+            </div>
+            <div class="fashion-film-caption" data-i18n="fLeftTitle">The Atelier</div>
+          </div>
+
+          <!-- Center Editorial Column -->
+          <div class="fashion-center-copy">
+            <h1 class="fashion-heading" data-i18n="fHeading">Fashion</h1>
+            <p class="fashion-sub" data-i18n="fSub">
+              Two looks from The Atelier by Professor Jimmy Choo, filmed from the front row at Barcelona Bridal Fashion Week.
+            </p>
+            <button type="button" id="playBothBtn" class="lane-link">
+              <span>▶</span> <span data-i18n="playBoth">Play Both Films</span>
+            </button>
+          </div>
+
+          <!-- Right Film: The Real Swan (00:16) -->
+          <div class="fashion-film-col right-stagger">
+            <div class="fashion-video-frame" data-film-index="1">
+              <video id="fashionVid2" src="./assets/videos/fashion-swan.mp4#t=4.2" poster="./assets/posters/fashion-swan.jpg" muted loop playsinline preload="metadata"></video>
+              <span class="film-duration">00:16</span>
+              <span class="film-play-circle" aria-hidden="true">▶</span>
+            </div>
+            <div class="fashion-film-caption" data-i18n="fRightTitle">The Real Swan</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. STATS (340K+ & 24-48h Only) + AS SEEN & REGISTERED IN (Without BBFW & Without EN·ES·RU) -->
+    <section class="stats-strip-wrap">
+      <div class="container">
+        <div class="two-stats-row">
+          <div>
+            <div class="stat-number">340K+</div>
+            <div class="stat-caption" data-i18n="stat1">Organic Reel Views</div>
+          </div>
+          <div>
+            <div class="stat-number">24–48h</div>
+            <div class="stat-caption" data-i18n="stat2">Curated Delivery</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="as-seen-band" aria-label="As Seen & Registered In">
+      <div class="container">
+        <div class="as-seen-label" data-i18n="asSeenLabel">As Seen & Registered In</div>
+        <div class="as-seen-logos">
+          <a class="as-seen-item" href="https://wezoree.com/inspiration/the-seashell-that-defied-ai-a-wedding-editorial-built-by-hand/" target="_blank" rel="noopener">
+            WEZOREE <span data-i18n="tagFeatured">FEATURED</span>
+          </a>
+          <a class="as-seen-item" href="https://thewed.com/" target="_blank" rel="noopener">
+            THE WED <span data-i18n="tagMember">MEMBER</span>
+          </a>
+          <a class="as-seen-item" href="https://loverly.com/real-weddings/a-minimalist-wedding-editorial-inside-a-historic-barcelona-mansion" target="_blank" rel="noopener">
+            LOVERLY <span data-i18n="tagPublished">PUBLISHED</span>
+          </a>
+          <a class="as-seen-item" href="https://www.instagram.com/bydalemia/" target="_blank" rel="noopener">
+            REVISTA MUSTIQUE
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. FOUR ALTERNATING PICTURES: THE SEA · PALAUET · THE SEA · PALAUET -->
+    <section class="sea-palauet-section">
+      <div class="container">
+        <div class="four-photo-grid">
+          <div class="alt-photo-card">
+            <div class="alt-photo-frame">
+              <img src="./assets/editorial-seashell-2.jpg" alt="The Sea — Costa Brava editorial by Dalemia" />
+            </div>
+            <div class="alt-photo-caption" data-i18n="alt1">I · The Sea — Costa Brava</div>
+          </div>
+
+          <div class="alt-photo-card">
+            <div class="alt-photo-frame">
+              <img src="./assets/palauet-strip-1.jpg" alt="Palauet d'Orsà — Barcelona editorial by Dalemia" />
+            </div>
+            <div class="alt-photo-caption" data-i18n="alt2">II · Palauet d'Orsà — Barcelona</div>
+          </div>
+
+          <div class="alt-photo-card">
+            <div class="alt-photo-frame">
+              <img src="./assets/sea-cand-7.jpg" alt="Dawn Tide — Costa Brava editorial by Dalemia" />
+            </div>
+            <div class="alt-photo-caption" data-i18n="alt3">III · Dawn Tide — Costa Brava</div>
+          </div>
+
+          <div class="alt-photo-card">
+            <div class="alt-photo-frame">
+              <img src="./assets/palauet-strip-2.jpg" alt="Lumière et Forme — Palauet d'Orsà by Dalemia" />
+            </div>
+            <div class="alt-photo-caption" data-i18n="alt4">IV · Lumière et Forme — Palauet d'Orsà</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. COMBINED EDITORIAL MANIFESTO + "I'M MARCELA" -->
+    <section class="marcela-manifesto">
+      <div class="marcela-manifesto-inner">
+        <div class="origin-line">
+          <span data-i18n="manifKicker">Editorial Manifesto</span>
+          <span>·</span>
+          <span>BARCELONA</span>
+          <span class="origin-rule" aria-hidden="true"></span>
+          <span data-i18n="worldwideLbl">WORLDWIDE</span>
+        </div>
+
+        <h2 class="marcela-headline" data-i18n-html="marcelaHeadline">
+          I’m Marcela, the wedding content creator behind <em>Dalemia</em>.
+        </h2>
+
+        <p class="marcela-story" data-i18n="marcelaStory">
+          On the Costa Brava, I planned our shoot around the tide. At sunrise, a hand-carved shell stood at the water’s edge. At Palauet d’Orsà, we gave the bride a mirror in place of a bouquet to capture those quiet minutes before the vows.
+        </p>
+
+        <p class="manifesto-subquote" data-i18n="manifestoQuote">
+          “Guided by restraint over maximalism—where soft morning light, architecture, and real human conviction replace artificial illusion.”
+        </p>
+
+        <div class="manifesto-links">
+          <a class="lane-link" href="https://wezoree.com/inspiration/the-seashell-that-defied-ai-a-wedding-editorial-built-by-hand/" target="_blank" rel="noopener">
+            <span>WEZOREE</span> <span>↗</span>
+          </a>
+          <a class="lane-link" href="https://loverly.com/real-weddings/a-minimalist-wedding-editorial-inside-a-historic-barcelona-mansion" target="_blank" rel="noopener">
+            <span>LOVERLY</span> <span>↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. MEMBERSHIP — CROSSING WEZOREE & THE WED EDITORIAL "LITTLE PAPERS" -->
+    <section class="membership-band">
+      <div class="container">
+        <div class="membership-grid">
+          <!-- Crossing / Overlapping Wezoree + THE WED Little Papers -->
+          <div class="papers-stage">
+            <!-- Paper 1: WEZOREE -->
+            <a class="paper-sheet paper-wezoree" href="https://wezoree.com/inspiration/the-seashell-that-defied-ai-a-wedding-editorial-built-by-hand/" target="_blank" rel="noopener">
+              <div class="paper-topbar">
+                <span>☰</span>
+                <span class="paper-pub-name">WEZOREE</span>
+                <span>◯</span>
+              </div>
+              <div class="paper-thumbs-4">
+                <img src="./assets/editorial-seashell-4.jpg" alt="Wezoree spread 1" />
+                <img src="./assets/editorial-seashell-hero.jpg" alt="Wezoree spread 2" />
+                <img src="./assets/sea-cand-8.jpg" alt="Wezoree spread 3" />
+                <img src="./assets/sea-cand-7.jpg" alt="Wezoree spread 4" />
+              </div>
+              <div class="paper-crumb">Home / Inspiration / Styled Shoots / The Seashell That Defied AI</div>
+              <div class="paper-title">The Seashell That Defied AI: A Wedding Editorial Built by Hand</div>
+              <div class="paper-meta">Author: Natali Grace Levine · Published Feature</div>
+            </a>
+
+            <!-- Paper 2: THE WED (Crossing / Overlapping Wezoree) -->
+            <a class="paper-sheet paper-thewed" href="https://thewed.com/" target="_blank" rel="noopener">
+              <div class="paper-topbar">
+                <span>☰</span>
+                <span class="paper-pub-name">THE WED</span>
+                <span>◯</span>
+              </div>
+              <div class="paper-thumbs-3">
+                <img src="./assets/palauet-strip-1.jpg" alt="The Wed portfolio 1" />
+                <img src="./assets/editorial-palauet-2.jpg" alt="The Wed portfolio 2" />
+                <img src="./assets/palauet-strip-2.jpg" alt="The Wed portfolio 3" />
+              </div>
+              <div class="paper-crumb">Vendors / Spain / Content Creators / Dalemia Weddings</div>
+              <div class="paper-title">Dalemia — Curated Bridal Content & Editorial Storytelling</div>
+              <div class="paper-meta">Barcelona, Spain · Worldwide Member Directory</div>
+            </a>
+          </div>
+
+          <div class="membership-copy">
+            <div class="mem-label" data-i18n="memLabel">Membership</div>
+            <h2 data-i18n="memHeading">Part of a community.</h2>
+            <p data-i18n="memText">
+              Dalemia’s work is published on Wezoree and registered with THE WED—global communities of curated wedding professionals.
+            </p>
+            <div class="mem-links">
+              <a class="lane-link" href="https://wezoree.com/inspiration/the-seashell-that-defied-ai-a-wedding-editorial-built-by-hand/" target="_blank" rel="noopener" data-i18n="memLink1">Read the feature on Wezoree</a>
+              <a class="lane-link" href="https://thewed.com/" target="_blank" rel="noopener" data-i18n="memLink2">Explore THE WED</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. UNIFIED WEDDINGS & VENUES (Row 1: 4 Venues with Views | Row 2: 4 Weddings with 4th B&W) -->
+    <section id="weddings-venues" class="weddings-venues-section">
+      <div class="container">
+        <div class="category-header">
+          <h2 class="category-title" data-i18n="wvTitle">Weddings & Venues</h2>
+          <a class="lane-link" href="https://www.instagram.com/bydalemia/reels/" target="_blank" rel="noopener" data-i18n="seeMoreWed">See more Weddings</a>
+        </div>
+        <p class="category-desc" data-i18n="wvDesc">
+          Intimate, unscripted moments from real celebrations across Catalonia and Spain—filmed discreetly as the day naturally unfolds.
+        </p>
+
+        <!-- ROW 1: VENUES (125K Jalpí, 143K Ayuntamiento BCN, 36.7K Catalina Gavà Mar, 13.1K Casa Anamaria) -->
+        <div class="grid-4 swipe-rail" id="railVenues">
+          <!-- 1. 125K Castell de Jalpi -->
+          <article class="lane-card" data-film-index="2">
+            <div class="lane-media">
+              <video src="./assets/videos/reel-castell-jalpi-124k.mp4#t=0.2" poster="./assets/posters/venue-jalpi.jpg" muted loop playsinline preload="metadata"></video>
+              <span class="lane-views-tag">125K VIEWS</span>
+              <span class="lane-venue-tag">CASTELL DE JALPÍ</span>
+            </div>
+            <div class="lane-card-kicker" data-i18n="v1Kick">Venues — Floral Architecture</div>
+            <h3 class="lane-card-title" data-i18n="v1Title">Sculptural Florals & Pleated Fans</h3>
+            <p class="lane-card-text" data-i18n="v1Text">Oversized pleated textile structures paired with oxblood and burgundy floral clusters at Castell de Jalpí.</p>
+          </article>
+
+          <!-- 2. 143K Ayuntamiento de Barcelona (Historical Architecture) -->
+          <article class="lane-card" data-film-index="3">
+            <div class="lane-media">
+              <video src="./assets/videos/venue-ayuntamiento-143k.mp4#t=0.2" poster="./assets/posters/venue-ayuntamiento.jpg" muted loop playsinline preload="metadata"></video>
+              <span class="lane-views-tag">143K VIEWS</span>
+              <span class="lane-venue-tag">AYUNTAMIENTO DE BARCELONA</span>
+            </div>
+            <div class="lane-card-kicker" data-i18n="v2Kick">Venues — Historic Architecture</div>
+            <h3 class="lane-card-title" data-i18n="v2Title">Bringing Historic Stone to Life</h3>
+            <p class="lane-card-text" data-i18n="v2Text">Florals, textures, and compositions chosen to honor the centuries-old architectural character of Ayuntamiento de Barcelona.</p>
+          </article>
+
+          <!-- 3. 36.7K Catalina Gavà Mar -->
+          <article class="lane-card" data-film-index="4">
+            <div class="lane-media">
+              <video src="./assets/videos/venue-catalina-37k.mp4#t=0.2" poster="./assets/posters/venue-catalina.jpg" muted loop playsinline preload="metadata"></video>
+              <span class="lane-views-tag">36.7K VIEWS</span>
+              <span class="lane-venue-tag">CATALINA GAVÀ MAR</span>
+            </div>
+            <div class="lane-card-kicker" data-i18n="v3Kick">Venues — Tablescape Styling</div>
+            <h3 class="lane-card-title" data-i18n="v3Title">Citrus, Lemons & Mediterranean Light</h3>
+            <p class="lane-card-text" data-i18n="v3Text">Vibrant lemons, limoncello notes, and sun-drenched coastal florals styled at Restaurante Catalina Gavà Mar.</p>
+          </article>
+
+          <!-- 4. 13.1K Casa Anamaria -->
+          <article class="lane-card" data-film-index="5">
+            <div class="lane-media">
+              <video src="./assets/videos/wedding-casaanamaria-13k.mp4#t=0.2" poster="./assets/posters/venue-casaanamaria.jpg" muted loop playsinline preload="metadata"></video>
+              <span class="lane-views-tag">13.1K VIEWS</span>
+              <span class="lane-venue-tag">CASA ANAMARIA</span>
+            </div>
+            <div class="lane-card-kicker" data-i18n="v4Kick">Venues — Garden Reception</div>
+            <h3 class="lane-card-title" data-i18n="v4Title">N & Q — The Heart of the Table</h3>
+            <p class="lane-card-text" data-i18n="v4Text">An intimate olive-tree setting designed for hours of conversation, belonging, and timeless warmth at Casa Anamaria.</p>
+          </article>
+        </div>
+
+        <hr class="rows-divider" />
+
+        <!-- ROW 2: WEDDINGS (7.5K Santa Romana, 4.4K Y&J Jalpí, 3.8K Santa Romana, 1,379 Y&J Jalpí in B&W) -->
+        <div class="grid-4 swipe-rail" id="railWeddings">
+          <!-- 5. Santa Romana (7.5K) -->
+          <article class="lane-card" data-film-index="6">
+            <div class="lane-media">
+              <video src="./assets/videos/wedding-santaromana-7k.mp4#t=0.2" poster="./assets/posters/wedding-sr7k.jpg" muted loop playsinline preload="metadata"></video>
+              <span class="lane-views-tag">7.5K VIEWS</span>
+              <span class="lane-venue-tag">SANTA ROMANA</span>
+            </div>
+            <div class="lane-card-kicker" data-i18n="w1Kick">Real Weddings</div>
+            <h3 class="lane-card-title" data-i18n="w1Title">She, Fully Herself</h3>
+            <p class="lane-card-text" data-i18n="w1Text">The quiet grace of a bride completely at ease—embracing every detail and emotion just as she is at Santa Romana.</p>
+          </article>
+
+          <!-- 6. Castell de Jalpí — Y & J (4.4K) -->
+          <article class="lane-card" data-film-index="7">
+            <div class="lane-media">
+              <video src="./assets/videos/wedding-jalpi-4392.mp4#t=0.2" poster="./assets/posters/wedding-jalpi-44k.jpg" muted loop playsinline preload="metadata"></video>
+              <span class="lane-views-tag">4.4K VIEWS</span>
+              <span class="lane-venue-tag">CASTELL DE JALPÍ</span>
+            </div>
+            <div class="lane-card-kicker" data-i18n="w2Kick">Real Weddings</div>
+            <h3 class="lane-card-title" data-i18n="w2Title">Y & J — A Whole Universe</h3>
+            <p class="lane-card-text" data-i18n="w2Text">Romantic castle grandeur, bespoke floral concepts, and raw emotional connection captured at Castell de Jalpí.</p>
+          </article>
+
+          <!-- 7. Santa Romana — M & J (3.8K) -->
+          <article class="lane-card" data-film-index="8">
+            <div class="lane-media">
+              <video src="./assets/videos/wedding-santaromana-3800.mp4#t=0.2" poster="./assets/posters/wedding-sr38k.jpg" muted loop playsinline preload="metadata"></video>
+              <span class="lane-views-tag">3.8K VIEWS</span>
+              <span class="lane-venue-tag">SANTA ROMANA</span>
+            </div>
+            <div class="lane-card-kicker" data-i18n="w3Kick">Real Weddings</div>
+            <h3 class="lane-card-title" data-i18n="w3Title">M & J — Mediterranean Balance</h3>
+            <p class="lane-card-text" data-i18n="w3Text">Refined yet relaxed, elegant yet deeply personal—set against the sunlit stone and gardens of Santa Romana.</p>
+          </article>
+
+          <!-- 8. Castell de Jalpí — Y & J (1,379 views — KEPT BLACK & WHITE) -->
+          <article class="lane-card" data-film-index="9">
+            <div class="lane-media bw-film">
+              <video src="./assets/videos/wedding-jalpi-1366.mp4#t=0.2" poster="./assets/posters/wedding-jalpi-1379.jpg" muted loop playsinline preload="metadata"></video>
+              <span class="lane-views-tag">1,379 VIEWS</span>
+              <span class="lane-venue-tag">CASTELL DE JALPÍ</span>
+            </div>
+            <div class="lane-card-kicker" data-i18n="w4Kick">Real Weddings</div>
+            <h3 class="lane-card-title" data-i18n="w4Title">Y & J — Evening Celebration</h3>
+            <p class="lane-card-text" data-i18n="w4Text">Timeless black-and-white emotion, late-night movement, and unfiltered joy under the Catalan night sky.</p>
+          </article>
+        </div>
+
+        <!-- Slide / Swipe to Next Video Interactive Bar ("Deslizar al siguiente video") -->
+        <div class="slide-bar">
+          <span class="slide-hint" data-i18n="slideHint">Tap any film to screen with sound · Swipe or slide to the next video</span>
+          <div class="slide-btns">
+            <button type="button" class="slide-btn" id="openScreeningStart" data-i18n="btnScreenAll">▶ Screen & Slide Through Films</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. CONNECT WITH MARCELA -->
+    <section id="inquire" class="inquire-section">
+      <div class="container">
+        <div class="inquire-grid">
+          <div class="inquire-copy">
+            <div class="kicker" data-i18n="inqKicker">Inquiries & Commissions</div>
+            <h2 data-i18n="inqTitle">Connect with Marcela</h2>
+            <p data-i18n="inqDesc">
+              Available for luxury weddings, editorial concepts, and brand collaborations across Barcelona, Spain, and worldwide destinations in English, Spanish, and Russian.
+            </p>
+
+            <div class="contact-rows">
+              <div class="contact-row">
+                <span>WhatsApp</span>
+                <a href="https://wa.me/34608303089" target="_blank" rel="noopener">+34 608 303 089</a>
+              </div>
+              <div class="contact-row">
+                <span>Email</span>
+                <a href="mailto:infodalemia@gmail.com">infodalemia@gmail.com</a>
+              </div>
+              <div class="contact-row">
+                <span>Instagram</span>
+                <a href="https://www.instagram.com/bydalemia/" target="_blank" rel="noopener">@bydalemia</a>
+              </div>
+              <div class="contact-row">
+                <span data-i18n="baseLbl">Location</span>
+                <strong data-i18n="baseVal">Barcelona, Spain · Worldwide</strong>
+              </div>
+            </div>
+          </div>
+
+          <form class="minimal-form" onsubmit="return false;">
+            <div class="form-2col">
+              <div class="f-group">
+                <label for="fName" data-i18n="lblName">Names</label>
+                <input id="fName" type="text" placeholder="Elena & Marc" />
+              </div>
+              <div class="f-group">
+                <label for="fDate" data-i18n="lblDate">Date</label>
+                <input id="fDate" type="text" placeholder="Summer 2027" />
+              </div>
+            </div>
+            <div class="f-group">
+              <label for="fPlace" data-i18n="lblPlace">Venue</label>
+              <input id="fPlace" type="text" placeholder="Barcelona, Costa Brava, Mallorca..." />
+            </div>
+            <div class="f-group">
+              <label for="fMsg" data-i18n="lblMsg">Message</label>
+              <textarea id="fMsg" rows="3" placeholder="Tell Marcela about your wedding or editorial vision..."></textarea>
+            </div>
+            <div class="form-btns">
+              <button type="button" class="btn-black" id="waBtn" data-i18n="btnWa">Inquire via WhatsApp</button>
+              <button type="button" class="btn-line" id="mailBtn" data-i18n="btnMail">Inquire via Email</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- DARK FOOTER -->
+  <footer class="lane-footer">
+    <div class="container">
+      <div class="footer-top">
+        <img class="footer-logo-white" src="./assets/logo-white.png" alt="Dalemia Weddings" />
+        <nav class="footer-nav">
+          <a href="#fashion" data-i18n="fHeading">Fashion</a>
+          <a href="#weddings-venues" data-i18n="wvTitle">Weddings & Venues</a>
+          <a href="#inquire" data-i18n="inqTitle">Connect with Marcela</a>
+          <a href="https://www.instagram.com/bydalemia/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://wezoree.com/inspiration/the-seashell-that-defied-ai-a-wedding-editorial-built-by-hand/" target="_blank" rel="noopener">Wezoree</a>
+          <a href="https://thewed.com/" target="_blank" rel="noopener">THE WED</a>
+          <a href="https://loverly.com/vendors/dalemia-weddings" target="_blank" rel="noopener">Loverly</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 DALEMIA · Barcelona, Spain. All rights reserved.</span>
+        <span>+34 608 303 089 · infodalemia@gmail.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SWIPEABLE ON-SITE REEL SCREENING MODAL (Supports Touch Swipe + Prev/Next Arrows) -->
+  <div id="reelModal" class="reel-modal" role="dialog" aria-modal="true">
+    <div class="reel-modal-inner">
+      <button type="button" class="reel-modal-close" id="closeModal">✕ Close</button>
+      <div id="modalVideoWrap" class="reel-modal-video-wrap">
+        <video id="modalPlayer" controls playsinline></video>
+      </div>
+      <div class="reel-modal-meta">
+        <div id="modalCounter" class="modal-counter">01 / 10</div>
+        <div id="modalKick" class="kicker" style="color:rgba(255,255,255,0.65);">DALEMIA</div>
+        <h3 id="modalHead">Film</h3>
+        <p id="modalBody"></p>
+
+        <div class="modal-swipe-controls">
+          <button type="button" class="modal-nav-btn" id="prevFilmBtn" data-i18n="prevVideo">← Previous</button>
+          <button type="button" class="modal-nav-btn" id="nextFilmBtn" data-i18n="nextVideo">Next Video →</button>
+        </div>
+
+        <a id="modalIg" href="https://www.instagram.com/bydalemia/" target="_blank" rel="noopener" class="lane-link" style="color:#fff;border-color:#fff;">Instagram ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const FILMS = [
+      {
+        src: "./assets/videos/fashion-jimmychoo-253k.mp4",
+        ig: "https://www.instagram.com/bydalemia/reel/DcTt4b4oexk/",
+        venue: "BARCELONA BRIDAL FASHION WEEK",
+        titleKey: "fLeftTitle",
+        descKey: "fSub",
+        bw: false
+      },
+      {
+        src: "./assets/videos/fashion-swan.mp4",
+        ig: "https://www.instagram.com/bydalemia/reel/DXfFUS0CCl7/",
+        venue: "THE ATELIER BY PROF. JIMMY CHOO",
+        titleKey: "fRightTitle",
+        descKey: "fSub",
+        bw: false
+      },
+      {
+        src: "./assets/videos/reel-castell-jalpi-124k.mp4",
+        ig: "https://www.instagram.com/bydalemia/reel/Deum8Lfo424/",
+        venue: "CASTELL DE JALPÍ · 125K VIEWS",
+        titleKey: "v1Title",
+        descKey: "v1Text",
+        bw: false
+      },
+      {
+        src: "./assets/videos/venue-ayuntamiento-143k.mp4",
+        ig: "https://www.instagram.com/bydalemia/reel/DaLdcjToA2k/",
+        venue: "AYUNTAMIENTO DE BARCELONA · 143K VIEWS",
+        titleKey: "v2Title",
+        descKey: "v2Text",
+        bw: false
+      },
+      {
+        src: "./assets/videos/venue-catalina-37k.mp4",
+        ig: "https://www.instagram.com/bydalemia/reel/DadhmGWIeoU/",
+        venue: "CATALINA GAVÀ MAR · 36.7K VIEWS",
+        titleKey: "v3Title",
+        descKey: "v3Text",
+        bw: false
+      },
+      {
+        src: "./assets/videos/wedding-casaanamaria-13k.mp4",
+        ig: "https://www.instagram.com/bydalemia/reel/DavcBfMos0H/",
+        venue: "CASA ANAMARIA · 13.1K VIEWS",
+        titleKey: "v4Title",
+        descKey: "v4Text",
+        bw: false
+      },
+      {
+        src: "./assets/videos/wedding-santaromana-7k.mp4",
+        ig: "https://www.instagram.com/bydalemia/reel/DZksNYUo9qO/",
+        venue: "SANTA ROMANA · 7.5K VIEWS",
+        titleKey: "w1Title",
+        descKey: "w1Text",
+        bw: false
+      },
+      {
+        src: "./assets/videos/wedding-jalpi-4392.mp4",
+        ig: "https://www.instagram.com/bydalemia/reel/DerhTMmIh4L/",
+        venue: "CASTELL DE JALPÍ · 4.4K VIEWS",
+        titleKey: "w2Title",
+        descKey: "w2Text",
+        bw: false
+      },
+      {
+        src: "./assets/videos/wedding-santaromana-3800.mp4",
+        ig: "https://www.instagram.com/floratelie_events/reel/DZcssIhoBsN/",
+        venue: "SANTA ROMANA · 3.8K VIEWS",
+        titleKey: "w3Title",
+        descKey: "w3Text",
+        bw: false
+      },
+      {
+        src: "./assets/videos/wedding-jalpi-1366.mp4",
+        ig: "https://www.instagram.com/bydalemia/reel/DfE_5N3odbU/",
+        venue: "CASTELL DE JALPÍ · 1,379 VIEWS",
+        titleKey: "w4Title",
+        descKey: "w4Text",
+        bw: true
+      }
+    ];
+
+    const I18N = {
+      en: {
+        fLeftTitle: "The Atelier",
+        fHeading: "Fashion",
+        fSub: "Two looks from The Atelier by Professor Jimmy Choo, filmed from the front row at Barcelona Bridal Fashion Week.",
+        playBoth: "Play Both Films",
+        pauseBoth: "Pause Both Films",
+        fRightTitle: "The Real Swan",
+        stat1: "Organic Reel Views",
+        stat2: "Curated Delivery",
+        asSeenLabel: "As Seen & Registered In",
+        tagFeatured: "FEATURED",
+        tagMember: "MEMBER",
+        tagPublished: "PUBLISHED",
+        alt1: "I · The Sea — Costa Brava",
+        alt2: "II · Palauet d'Orsà — Barcelona",
+        alt3: "III · Dawn Tide — Costa Brava",
+        alt4: "IV · Lumière et Forme — Palauet d'Orsà",
+        manifKicker: "Editorial Manifesto",
+        worldwideLbl: "WORLDWIDE",
+        marcelaHeadline: "I’m Marcela, the wedding content creator behind <em>Dalemia</em>.",
+        marcelaStory: "On the Costa Brava, I planned our shoot around the tide. At sunrise, a hand-carved shell stood at the water’s edge. At Palauet d’Orsà, we gave the bride a mirror in place of a bouquet to capture those quiet minutes before the vows.",
+        manifestoQuote: "“Guided by restraint over maximalism—where soft morning light, architecture, and real human conviction replace artificial illusion.”",
+        memLabel: "Membership",
+        memHeading: "Part of a community.",
+        memText: "Dalemia’s work is published on Wezoree and registered with THE WED—global communities of curated wedding professionals.",
+        memLink1: "Read the feature on Wezoree",
+        memLink2: "Explore THE WED",
+        wvTitle: "Weddings & Venues",
+        seeMoreWed: "See more Weddings",
+        wvDesc: "Intimate, unscripted moments from real celebrations across Catalonia and Spain—filmed discreetly as the day naturally unfolds.",
+        v1Kick: "Venues — Floral Architecture",
+        v1Title: "Sculptural Florals & Pleated Fans",
+        v1Text: "Oversized pleated textile structures paired with oxblood and burgundy floral clusters at Castell de Jalpí.",
+        v2Kick: "Venues — Historic Architecture",
+        v2Title: "Bringing Historic Stone to Life",
+        v2Text: "Florals, textures, and compositions chosen to honor the centuries-old architectural character of Ayuntamiento de Barcelona.",
+        v3Kick: "Venues — Tablescape Styling",
+        v3Title: "Citrus, Lemons & Mediterranean Light",
+        v3Text: "Vibrant lemons, limoncello notes, and sun-drenched coastal florals styled at Restaurante Catalina Gavà Mar.",
+        v4Kick: "Venues — Garden Reception",
+        v4Title: "N & Q — The Heart of the Table",
+        v4Text: "An intimate olive-tree setting designed for hours of conversation, belonging, and timeless warmth at Casa Anamaria.",
+        w1Kick: "Real Weddings",
+        w1Title: "She, Fully Herself",
+        w1Text: "The quiet grace of a bride completely at ease—embracing every detail and emotion just as she is at Santa Romana.",
+        w2Kick: "Real Weddings",
+        w2Title: "Y & J — A Whole Universe",
+        w2Text: "Romantic castle grandeur, bespoke floral concepts, and raw emotional connection captured at Castell de Jalpí.",
+        w3Kick: "Real Weddings",
+        w3Title: "M & J — Mediterranean Balance",
+        w3Text: "Refined yet relaxed, elegant yet deeply personal—set against the sunlit stone and gardens of Santa Romana.",
+        w4Kick: "Real Weddings",
+        w4Title: "Y & J — Evening Celebration",
+        w4Text: "Timeless black-and-white emotion, late-night movement, and unfiltered joy under the Catalan night sky.",
+        slideHint: "Tap any film to screen with sound · Swipe or slide to the next video",
+        btnScreenAll: "▶ Screen & Slide Through Films",
+        prevVideo: "← Previous",
+        nextVideo: "Next Video →",
+        inqKicker: "Inquiries & Commissions",
+        inqTitle: "Connect with Marcela",
+        inqDesc: "Available for luxury weddings, editorial concepts, and brand collaborations across Barcelona, Spain, and worldwide destinations in English, Spanish, and Russian.",
+        baseLbl: "Location",
+        baseVal: "Barcelona, Spain · Worldwide",
+        lblName: "Names",
+        lblDate: "Date",
+        lblPlace: "Venue",
+        lblMsg: "Message",
+        btnWa: "Inquire via WhatsApp",
+        btnMail: "Inquire via Email",
+        waHello: "Hello Marcela, I visited DALEMIA and would love to inquire about availability."
+      },
+      es: {
+        fLeftTitle: "The Atelier",
+        fHeading: "Fashion",
+        fSub: "Dos looks de The Atelier by Professor Jimmy Choo, grabados en primera fila durante Barcelona Bridal Fashion Week.",
+        playBoth: "Reproducir Ambos Films",
+        pauseBoth: "Pausar Films",
+        fRightTitle: "The Real Swan",
+        stat1: "Vistas Orgánicas en Reels",
+        stat2: "Entrega Curada",
+        asSeenLabel: "Publicado y Registrado En",
+        tagFeatured: "DESTACADO",
+        tagMember: "MIEMBRO",
+        tagPublished: "PUBLICADO",
+        alt1: "I · El Mar — Costa Brava",
+        alt2: "II · Palauet d'Orsà — Barcelona",
+        alt3: "III · Marea al Amanecer — Costa Brava",
+        alt4: "IV · Lumière et Forme — Palauet d'Orsà",
+        manifKicker: "Manifiesto Editorial",
+        worldwideLbl: "INTERNACIONAL",
+        marcelaHeadline: "Soy Marcela, la creadora de contenido nupcial detrás de <em>Dalemia</em>.",
+        marcelaStory: "En la Costa Brava planifiqué nuestra sesión siguiendo la marea. Al amanecer, una concha tallada a mano reposaba a la orilla del mar. En el Palauet d’Orsà entregamos a la novia un espejo en lugar de un ramo para capturar esos minutos de silencio antes de los votos.",
+        manifestoQuote: "«Guiada por la sutileza frente al exceso, donde la luz suave de la mañana, la arquitectura y la emoción humana real sustituyen cualquier artificio.»",
+        memLabel: "Membership",
+        memHeading: "Parte de una comunidad.",
+        memText: "El trabajo de Dalemia está publicado en Wezoree y registrado en THE WED, comunidades globales de profesionales nupciales seleccionados.",
+        memLink1: "Leer el reportaje en Wezoree",
+        memLink2: "Explorar THE WED",
+        wvTitle: "Weddings & Venues",
+        seeMoreWed: "Ver más Weddings",
+        wvDesc: "Instantes íntimos y sin guion de celebraciones reales en Cataluña y España, grabados con discreción mientras fluye el día.",
+        v1Kick: "Venues — Arquitectura Floral",
+        v1Title: "Flores Escultóricas y Abanicos Plisados",
+        v1Text: "Estructuras textiles plisadas monumentales junto a composiciones florales burdeos en Castell de Jalpí.",
+        v2Kick: "Venues — Arquitectura Histórica",
+        v2Title: "Dando Vida a la Piedra Histórica",
+        v2Text: "Flores, texturas y composiciones elegidas para honrar el carácter arquitectónico del Ayuntamiento de Barcelona.",
+        v3Kick: "Venues — Estilismo de Mesa",
+        v3Title: "Cítricos, Limones y Luz Mediterránea",
+        v3Text: "Limones vibrantes, notas de limoncello y flores bañadas por el sol en el restaurante Catalina Gavà Mar.",
+        v4Kick: "Venues — Recepción en Jardín",
+        v4Title: "N & Q — El Corazón de la Mesa",
+        v4Text: "Un escenario íntimo entre olivos pensado para horas de conversación, pertenencia y calidez en Casa Anamaria.",
+        w1Kick: "Real Weddings",
+        w1Title: "Ella, Plenamente Ella Misma",
+        w1Text: "La elegancia serena de una novia completamente cómoda consigo misma, viviendo cada emoción en Santa Romana.",
+        w2Kick: "Real Weddings",
+        w2Title: "Y & J — Todo un Universo",
+        w2Text: "Majestuosidad de castillo, diseño floral a medida y emoción pura capturados en Castell de Jalpí.",
+        w3Kick: "Real Weddings",
+        w3Title: "M & J — Equilibrio Mediterráneo",
+        w3Text: "Refinada pero cercana, elegante y profundamente personal frente a los jardines y piedra de Santa Romana.",
+        w4Kick: "Real Weddings",
+        w4Title: "Y & J — Celebración Nocturna",
+        w4Text: "Emoción atemporal en blanco y negro, movimiento nocturno y alegría sin filtros bajo el cielo catalán.",
+        slideHint: "Toca cualquier vídeo para ver con audio · Deslizar al siguiente vídeo",
+        btnScreenAll: "▶ Ver y Deslizar al Siguiente Vídeo",
+        prevVideo: "← Anterior",
+        nextVideo: "Siguiente Vídeo →",
+        inqKicker: "Consultas y Reservas",
+        inqTitle: "Connect with Marcela",
+        inqDesc: "Disponible para bodas, conceptos editoriales y colaboraciones con marcas en Barcelona, España y destinos internacionales en inglés, español y ruso.",
+        baseLbl: "Ubicación",
+        baseVal: "Barcelona, España · Internacional",
+        lblName: "Nombres",
+        lblDate: "Fecha",
+        lblPlace: "Espacio / Destino",
+        lblMsg: "Mensaje",
+        btnWa: "Consultar por WhatsApp",
+        btnMail: "Consultar por Email",
+        waHello: "Hola Marcela, he visto la web de DALEMIA y me encantaría consultar disponibilidad."
+      },
+      ru: {
+        fLeftTitle: "The Atelier",
+        fHeading: "Fashion",
+        fSub: "Два кутюрных образа The Atelier by Professor Jimmy Choo, снятые с первого ряда Barcelona Bridal Fashion Week.",
+        playBoth: "Смотреть Оба Фильма",
+        pauseBoth: "Пауза",
+        fRightTitle: "The Real Swan",
+        stat1: "Органических Просмотров",
+        stat2: "Срок Сдачи Материала",
+        asSeenLabel: "Публикации и Резиденции",
+        tagFeatured: "ПУБЛИКАЦИЯ",
+        tagMember: "РЕЗИДЕНТ",
+        tagPublished: "В ПРЕССЕ",
+        alt1: "I · Море — Коста-Брава",
+        alt2: "II · Palauet d'Orsà — Барселона",
+        alt3: "III · Рассветный Прилив — Коста-Брава",
+        alt4: "IV · Lumière et Forme — Palauet d'Orsà",
+        manifKicker: "Эдиториал-Манифест",
+        worldwideLbl: "ВЕСЬ МИР",
+        marcelaHeadline: "Я Марсела — свадебный контент-креатор и автор <em>Dalemia</em>.",
+        marcelaStory: "На Коста-Браве я спланировала съёмку по расписанию прилива: на рассвете у самой кромки воды стояла вырезанная вручную раковина. А в особняке Palauet d’Orsà вместо букета в руках невесты было зеркало — чтобы сохранить тихие минуты перед клятвами.",
+        manifestoQuote: "«Утончённая сдержанность вместо избыточности — там, где мягкий утренний свет, архитектура и живые чувства заменяют любую искусственность.»",
+        memLabel: "Membership",
+        memHeading: "Часть сообщества.",
+        memText: "Работы Dalemia опубликованы на Wezoree и представлены в THE WED — международных сообществах лучших свадебных профессионалов.",
+        memLink1: "Читать статью на Wezoree",
+        memLink2: "Открыть THE WED",
+        wvTitle: "Weddings & Venues",
+        seeMoreWed: "Больше Свадеб",
+        wvDesc: "Искренние, непостановочные мгновения реальных торжеств в Каталонии и Испании — снятые деликатно и естественно.",
+        v1Kick: "Venues — Флористическая Архитектура",
+        v1Title: "Скульптурные Цветы и Плиссе",
+        v1Text: "Масштабные текстильные веера в сочетании с глубокими винными композициями в замке Castell de Jalpí.",
+        v2Kick: "Venues — Историческая Архитектура",
+        v2Title: "Оживляя Исторический Камень",
+        v2Text: "Флористика и фактуры, подчёркивающие вековой архитектурный характер Ayuntamiento de Barcelona.",
+        v3Kick: "Venues — Сервировка и Декор",
+        v3Title: "Цитрусы, Лимоны и Свет Моря",
+        v3Text: "Яркие лимоны, ноты лимончелло и солнечная прибрежная эстетика в ресторане Catalina Gavà Mar.",
+        v4Kick: "Venues — Ужин в Саду",
+        v4Title: "N & Q — Сердце Праздничного Стола",
+        v4Text: "Камерный ужин среди оливковых деревьев, созданный для тёплых бесед и уюта в Casa Anamaria.",
+        w1Kick: "Real Weddings",
+        w1Title: "Быть Собой — Santa Romana",
+        w1Text: "Тихая грация невесты в полной гармонии с собой и каждой эмоцией дня в поместье Santa Romana.",
+        w2Kick: "Real Weddings",
+        w2Title: "Y & J — Целая Вселенная",
+        w2Text: "Величие старинного замка, авторский декор и глубина чувств пары в Castell de Jalpí.",
+        w3Kick: "Real Weddings",
+        w3Title: "M & J — Средиземноморский Баланс",
+        w3Text: "Утончённое, расслабленное и очень личное торжество в солнечных садах Santa Romana.",
+        w4Kick: "Real Weddings",
+        w4Title: "Y & J — Вечернее Торжество",
+        w4Text: "Вневременная чёрно-белая эстетика, драйв вечера и неподдельное счастье под небом Каталонии.",
+        slideHint: "Нажмите на фильм для просмотра со звуком · Листайте к следующему видео",
+        btnScreenAll: "▶ Смотреть и Листать Видео",
+        prevVideo: "← Назад",
+        nextVideo: "Следующее Видео →",
+        inqKicker: "Запросы и Бронирование",
+        inqTitle: "Connect with Marcela",
+        inqDesc: "Свадьбы, концептуальные эдиториалы и проекты для брендов в Барселоне, Испании и по всему миру на английском, испанском и русском языках.",
+        baseLbl: "Локация",
+        baseVal: "Барселона, Испания · Весь Мир",
+        lblName: "Имена",
+        lblDate: "Дата",
+        lblPlace: "Локация",
+        lblMsg: "Сообщение",
+        btnWa: "Написать в WhatsApp",
+        btnMail: "Написать на Email",
+        waHello: "Здравствуйте, Марсела! Увидели сайт DALEMIA и хотели бы узнать о свободных датах."
+      }
+    };
+
+    let currentLang = "en";
+    let bothPlaying = false;
+    let activeFilmIdx = 0;
+
+    function setLanguage(lang) {
+      if (!I18N[lang]) return;
+      currentLang = lang;
+      document.documentElement.lang = lang;
+      const d = I18N[lang];
+
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const k = el.getAttribute("data-i18n");
+        if (k === "playBoth") {
+          el.textContent = bothPlaying ? d.pauseBoth : d.playBoth;
+        } else if (d[k]) {
+          el.textContent = d[k];
+        }
+      });
+
+      document.querySelectorAll("[data-i18n-html]").forEach((el) => {
+        const k = el.getAttribute("data-i18n-html");
+        if (d[k]) el.innerHTML = d[k];
+      });
+
+      document.querySelectorAll(".lang-btn").forEach((btn) => {
+        btn.classList.toggle("active", btn.getAttribute("data-lang") === lang);
+      });
+    }
+
+    document.querySelectorAll(".lang-btn").forEach((btn) => {
+      btn.addEventListener("click", () => setLanguage(btn.getAttribute("data-lang")));
+    });
+
+    // "Play Both Films" button in Fashion Hero Triptych
+    const vid1 = document.getElementById("fashionVid1");
+    const vid2 = document.getElementById("fashionVid2");
+    const playBothBtn = document.getElementById("playBothBtn");
+
+    playBothBtn.addEventListener("click", () => {
+      const d = I18N[currentLang];
+      if (!bothPlaying) {
+        bothPlaying = true;
+        vid1.muted = false;
+        vid2.muted = true;
+        vid1.play().catch(() => { vid1.muted = true; vid1.play().catch(() => {}); });
+        vid2.play().catch(() => {});
+        playBothBtn.innerHTML = "<span>❚❚</span> <span data-i18n=\"playBoth\">" + d.pauseBoth + "</span>";
+      } else {
+        bothPlaying = false;
+        vid1.pause();
+        vid2.pause();
+        playBothBtn.innerHTML = "<span>▶</span> <span data-i18n=\"playBoth\">" + d.playBoth + "</span>";
+      }
+    });
+
+    // Hover silent preview on all video cards + click to open swipeable modal
+    const modal = document.getElementById("reelModal");
+    const modalWrap = document.getElementById("modalVideoWrap");
+    const player = document.getElementById("modalPlayer");
+    const modalCounter = document.getElementById("modalCounter");
+    const modalKick = document.getElementById("modalKick");
+    const modalHead = document.getElementById("modalHead");
+    const modalBody = document.getElementById("modalBody");
+    const modalIg = document.getElementById("modalIg");
+
+    function openFilmModal(index) {
+      activeFilmIdx = (index + FILMS.length) % FILMS.length;
+      const item = FILMS[activeFilmIdx];
+      const d = I18N[currentLang];
+
+      if (bothPlaying) {
+        bothPlaying = false;
+        vid1.pause();
+        vid2.pause();
+        playBothBtn.innerHTML = "<span>▶</span> <span data-i18n=\"playBoth\">" + d.playBoth + "</span>";
+      }
+
+      const numStr = String(activeFilmIdx + 1).padStart(2, "0") + " / " + String(FILMS.length).padStart(2, "0");
+      modalCounter.textContent = numStr;
+      modalKick.textContent = item.venue;
+      modalHead.textContent = d[item.titleKey] || "";
+      modalBody.textContent = d[item.descKey] || "";
+      modalIg.href = item.ig;
+      modalWrap.classList.toggle("bw-active", !!item.bw);
+
+      player.src = item.src;
+      player.muted = false;
+      modal.classList.add("open");
+      player.play().catch(() => {
+        player.muted = true;
+        player.play().catch(() => {});
+      });
+    }
+
+    // Auto-slide to next film when current film ends!
+    player.addEventListener("ended", () => {
+      openFilmModal(activeFilmIdx + 1);
+    });
+
+    document.querySelectorAll("[data-film-index]").forEach((el) => {
+      const idx = Number(el.getAttribute("data-film-index"));
+      const v = el.querySelector("video");
+
+      el.addEventListener("mouseenter", () => {
+        if (v && !bothPlaying) v.play().catch(() => {});
+      });
+      el.addEventListener("mouseleave", () => {
+        if (v && !bothPlaying) {
+          v.pause();
+          if (idx === 0) v.currentTime = 5.2;
+          else if (idx === 1) v.currentTime = 4.2;
+          else v.currentTime = 0.2;
+        }
+      });
+      el.addEventListener("click", () => openFilmModal(idx));
+    });
+
+    document.getElementById("openScreeningStart").addEventListener("click", () => openFilmModal(2));
+    document.getElementById("prevFilmBtn").addEventListener("click", () => openFilmModal(activeFilmIdx - 1));
+    document.getElementById("nextFilmBtn").addEventListener("click", () => openFilmModal(activeFilmIdx + 1));
+
+    function closePlayer() {
+      modal.classList.remove("open");
+      player.pause();
+      player.removeAttribute("src");
+    }
+
+    document.getElementById("closeModal").addEventListener("click", closePlayer);
+    modal.addEventListener("click", (e) => {
+      if (e.target === modal) closePlayer();
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (!modal.classList.contains("open")) return;
+      if (e.key === "Escape") closePlayer();
+      if (e.key === "ArrowRight") openFilmModal(activeFilmIdx + 1);
+      if (e.key === "ArrowLeft") openFilmModal(activeFilmIdx - 1);
+    });
+
+    // Touch swipe left/right inside modal ("Deslizar al siguiente video")
+    let touchStartX = 0;
+    modal.addEventListener("touchstart", (e) => {
+      touchStartX = e.changedTouches[0].screenX;
+    }, { passive: true });
+    modal.addEventListener("touchend", (e) => {
+      const dx = e.changedTouches[0].screenX - touchStartX;
+      if (Math.abs(dx) > 45) {
+        if (dx < 0) openFilmModal(activeFilmIdx + 1);
+        else openFilmModal(activeFilmIdx - 1);
+      }
+    }, { passive: true });
+
+    // Concierge Form Dispatch
+    function buildMsg() {
+      const d = I18N[currentLang];
+      const name = document.getElementById("fName").value.trim();
+      const date = document.getElementById("fDate").value.trim();
+      const place = document.getElementById("fPlace").value.trim();
+      const msg = document.getElementById("fMsg").value.trim();
+      const lines = [d.waHello];
+      if (name) lines.push("• " + d.lblName + ": " + name);
+      if (date) lines.push("• " + d.lblDate + ": " + date);
+      if (place) lines.push("• " + d.lblPlace + ": " + place);
+      if (msg) lines.push("• " + msg);
+      return lines.join("\n");
+    }
+
+    document.getElementById("waBtn").addEventListener("click", () => {
+      window.open("https://wa.me/34608303089?text=" + encodeURIComponent(buildMsg()), "_blank", "noopener");
+    });
+
+    document.getElementById("mailBtn").addEventListener("click", () => {
+      const name = document.getElementById("fName").value.trim() || "Inquiry";
+      window.location.href = "mailto:infodalemia@gmail.com?subject=" + encodeURIComponent("DALEMIA — " + name) + "&body=" + encodeURIComponent(buildMsg());
+    });
+
+    const navLang = (navigator.language || "").slice(0, 2).toLowerCase();
+    if (navLang === "es" || navLang === "ru") setLanguage(navLang);
+  </script>
+</body>
+</html>
